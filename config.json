@@ -1,0 +1,19 @@
+{
+  "seed": 31,
+  "epochs": 12,
+  "batch": 8,
+  "eval_batch": 16,
+  "side": 336,
+  "alpha": 16.0,
+  "beta": 1.0,
+  "lora_lr": 0.0001,
+  "head_lr": 0.0003,
+  "split": "author",
+  "lora_rank": 8,
+  "lora_last_layers": 4,
+  "head_hidden": 128,
+  "gap_weight": 0.25,
+  "anchor_weight": 0.5,
+  "weight_decay": 0.01,
+  "grad_clip": 1.0
+}
